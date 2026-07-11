@@ -1,0 +1,37 @@
+# Project: <name>
+
+<One-sentence description of what this project is.>
+
+## Commands
+- Install: `<cmd>`
+- Dev / run: `<cmd>`
+- Test: `<cmd>` (must pass before commit)
+- Lint: `<cmd>`
+- Build: `<cmd>`
+
+## Stack & conventions
+- Language / runtime: <e.g. TypeScript strict, Python 3.12>
+- Framework: <...>
+- Package manager: <...>
+- Style: <e.g. named exports only; no `any`; errors from src/errors.ts>
+
+## Architecture (the non-obvious parts)
+- `<dir>/` — <what lives here>
+- `<dir>/` — <what lives here>
+- <one flow: how a request / job moves through the system>
+
+## House rules
+- Always <e.g. add a test for behavior changes>.
+- Never <e.g. edit files under src/generated/ — they're codegen>.
+- <commit / branch convention>
+
+## Traps (things people/agents repeatedly get wrong)
+- <trap 1>
+- <trap 2>
+
+<!--
+Keep this LEAN — it's loaded on every turn, so every line is paid for
+constantly and bloat dilutes the rest. When a fact here grows into a
+multi-step PROCEDURE, move it to a skill instead.
+See ../04-claude-code-workflows/claude-md-config.md
+-->

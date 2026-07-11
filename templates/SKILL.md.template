@@ -1,0 +1,37 @@
+---
+name: <skill-name>
+description: >
+  Use when <concrete situation 1>, <situation 2>, or <situation 3>.
+  Trigger on the words a user would actually say: "<term>", "<term>".
+  Covers <frameworks/domain>. Do NOT use for <anti-trigger>.
+---
+
+# <Skill title>
+
+<One line: what this skill makes the agent do.>
+
+## When this applies
+- <situation>
+- <situation>
+
+## Rules / conventions
+- <the specific, concrete guidance the agent should follow>
+- <another rule — imperative and unambiguous>
+
+## Procedure
+1. <step>
+2. <step>
+3. <step — include a verification step: run tests / check output>
+
+## Reference (loaded on demand)
+For <detailed thing>, read `reference.md`.
+To <do a deterministic thing>, run `scripts/<script>.py`.
+
+<!--
+Tips:
+- The `description` is the TRIGGER, not documentation. Write it for how
+  users phrase requests. This is the #1 thing that decides if it fires.
+- Keep this body tight; push bulky detail into referenced files
+  (progressive disclosure — see ../02-skills/progressive-disclosure.md).
+- Inject live context with:  !`your-shell-command`
+-->

@@ -1,0 +1,19 @@
+# Secrets — never commit keys
+.env
+.env.*
+*.key
+**/settings.local.json
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Node / Python scratch
+node_modules/
+__pycache__/
+*.pyc
+.venv/
